@@ -1,0 +1,20 @@
+{
+  "note": "Từ thu3, thêm mosaic và mixup (augmentation ghép ảnh nâng cao) để tăng mật độ vật thể nhỏ và che khuất.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "scale": 0.4,
+    "translate": 0.1,
+    "mosaic": 1.0,
+    "mixup": 0.1
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
